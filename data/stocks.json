@@ -5,10 +5,10 @@
       "name": "Space Exploration Technologies Corp.",
       "currency": "USD",
       "exchange": "NMS",
-      "price": 154.5,
+      "price": 151,
       "previousClose": 149.24,
-      "dayHigh": 159.05,
-      "dayLow": 152.91,
+      "dayHigh": 155.24,
+      "dayLow": 148.19,
       "fiftyTwoWeekHigh": 225.64,
       "fiftyTwoWeekLow": 104.83,
       "history": [
@@ -321,6 +321,16 @@
           "date": "2026-12-28",
           "close": 154.47000122070312,
           "volume": 62772400
+        },
+        {
+          "date": "2026-12-29",
+          "close": 154.5,
+          "volume": 85077500
+        },
+        {
+          "date": "2026-12-30",
+          "close": 151,
+          "volume": 87167389
         }
       ]
     },
@@ -329,10 +339,10 @@
       "name": "Procure Space ETF",
       "currency": "USD",
       "exchange": "NGM",
-      "price": 40.83,
+      "price": 40.38,
       "previousClose": 42.42,
-      "dayHigh": 41.66,
-      "dayLow": 40.74,
+      "dayHigh": 41.09,
+      "dayLow": 40.02,
       "fiftyTwoWeekHigh": 68.212,
       "fiftyTwoWeekLow": 35.04,
       "history": [
@@ -645,6 +655,16 @@
           "date": "2026-12-28",
           "close": 41.0099983215332,
           "volume": 101700
+        },
+        {
+          "date": "2026-12-29",
+          "close": 40.83000183105469,
+          "volume": 131600
+        },
+        {
+          "date": "2026-12-30",
+          "close": 40.380001068115234,
+          "volume": 222923
         }
       ]
     },
@@ -653,10 +673,10 @@
       "name": "ARK Space & Defense Innovation ETF",
       "currency": "USD",
       "exchange": "BTS",
-      "price": 28.85,
+      "price": 28.62,
       "previousClose": 31.92,
-      "dayHigh": 29.38,
-      "dayLow": 28.77,
+      "dayHigh": 29.08,
+      "dayLow": 28.38,
       "fiftyTwoWeekHigh": 37.89,
       "fiftyTwoWeekLow": 24.475,
       "history": [
@@ -969,6 +989,16 @@
           "date": "2026-12-28",
           "close": 29.1200008392334,
           "volume": 419000
+        },
+        {
+          "date": "2026-12-29",
+          "close": 28.850000381469727,
+          "volume": 323700
+        },
+        {
+          "date": "2026-12-30",
+          "close": 28.6200008392334,
+          "volume": 571595
         }
       ]
     },
@@ -977,10 +1007,10 @@
       "name": "State Street SPDR S&P Kensho Final Frontiers ETF",
       "currency": "USD",
       "exchange": "PCX",
-      "price": 99.16,
+      "price": 98.475,
       "previousClose": 104.39,
-      "dayHigh": 101.44,
-      "dayLow": 98.81,
+      "dayHigh": 99.67,
+      "dayLow": 97.469,
       "fiftyTwoWeekHigh": 137.63,
       "fiftyTwoWeekLow": 84.42,
       "history": [
@@ -1293,6 +1323,16 @@
           "date": "2026-12-28",
           "close": 99.37000274658203,
           "volume": 16400
+        },
+        {
+          "date": "2026-12-29",
+          "close": 99.16000366210938,
+          "volume": 13500
+        },
+        {
+          "date": "2026-12-30",
+          "close": 98.4749984741211,
+          "volume": 11780
         }
       ]
     },
@@ -1301,10 +1341,10 @@
       "name": "iShares U.S. Aerospace & Defense ETF",
       "currency": "USD",
       "exchange": "BTS",
-      "price": 75.04,
+      "price": 74.83,
       "previousClose": 69.767,
-      "dayHigh": 75.76,
-      "dayLow": 74.78,
+      "dayHigh": 75.455,
+      "dayLow": 74.4,
       "fiftyTwoWeekHigh": 85.533,
       "fiftyTwoWeekLow": 65.787,
       "history": [
@@ -1617,6 +1657,16 @@
           "date": "2026-12-28",
           "close": 75.5199966430664,
           "volume": 1346000
+        },
+        {
+          "date": "2026-12-29",
+          "close": 75.04000091552734,
+          "volume": 1004200
+        },
+        {
+          "date": "2026-12-30",
+          "close": 74.83000183105469,
+          "volume": 1282041
         }
       ]
     },
@@ -1625,10 +1675,10 @@
       "name": "Invesco Aerospace & Defense ETF",
       "currency": "USD",
       "exchange": "PCX",
-      "price": 166.99,
+      "price": 167.02,
       "previousClose": 155.94,
-      "dayHigh": 168.32,
-      "dayLow": 166.469,
+      "dayHigh": 168.08,
+      "dayLow": 166.119,
       "fiftyTwoWeekHigh": 186.3,
       "fiftyTwoWeekLow": 146.02,
       "history": [
@@ -1941,6 +1991,16 @@
           "date": "2026-12-28",
           "close": 167.4600067138672,
           "volume": 161800
+        },
+        {
+          "date": "2026-12-29",
+          "close": 166.99000549316406,
+          "volume": 133600
+        },
+        {
+          "date": "2026-12-30",
+          "close": 167.02000427246094,
+          "volume": 236098
         }
       ]
     },
@@ -1949,10 +2009,10 @@
       "name": "Rocket Lab Corporation",
       "currency": "USD",
       "exchange": "NMS",
-      "price": 53.67,
+      "price": 53.46,
       "previousClose": 69.7,
-      "dayHigh": 56.9,
-      "dayLow": 53.4,
+      "dayHigh": 54.74,
+      "dayLow": 51.915,
       "fiftyTwoWeekHigh": 151,
       "fiftyTwoWeekLow": 42.12,
       "history": [
@@ -2265,6 +2325,16 @@
           "date": "2026-12-28",
           "close": 54.20500183105469,
           "volume": 12756400
+        },
+        {
+          "date": "2026-12-29",
+          "close": 53.66999816894531,
+          "volume": 12920000
+        },
+        {
+          "date": "2026-12-30",
+          "close": 53.459999084472656,
+          "volume": 12761665
         }
       ]
     },
@@ -2273,10 +2343,10 @@
       "name": "AST SpaceMobile, Inc.",
       "currency": "USD",
       "exchange": "NMS",
-      "price": 26.47,
+      "price": 25.19,
       "previousClose": 59.4,
-      "dayHigh": 28.36,
-      "dayLow": 26.135,
+      "dayHigh": 26.32,
+      "dayLow": 24.16,
       "fiftyTwoWeekHigh": 133.86,
       "fiftyTwoWeekLow": 21.742,
       "history": [
@@ -2589,6 +2659,16 @@
           "date": "2026-12-28",
           "close": 26.5,
           "volume": 15321300
+        },
+        {
+          "date": "2026-12-29",
+          "close": 26.469999313354492,
+          "volume": 15706800
+        },
+        {
+          "date": "2026-12-30",
+          "close": 25.190000534057617,
+          "volume": 16667373
         }
       ]
     },
@@ -2597,10 +2677,10 @@
       "name": "Redwire Corporation",
       "currency": "USD",
       "exchange": "NYQ",
-      "price": 6.14,
+      "price": 6.07,
       "previousClose": 10.73,
-      "dayHigh": 6.548,
-      "dayLow": 6.08,
+      "dayHigh": 6.24,
+      "dayLow": 5.93,
       "fiftyTwoWeekHigh": 26.64,
       "fiftyTwoWeekLow": 5.395,
       "history": [
@@ -2913,6 +2993,16 @@
           "date": "2026-12-28",
           "close": 6.150000095367432,
           "volume": 9844100
+        },
+        {
+          "date": "2026-12-29",
+          "close": 6.139999866485596,
+          "volume": 12549000
+        },
+        {
+          "date": "2026-12-30",
+          "close": 6.070000171661377,
+          "volume": 12878557
         }
       ]
     },
@@ -2921,10 +3011,10 @@
       "name": "Planet Labs PBC",
       "currency": "USD",
       "exchange": "NYQ",
-      "price": 11.9,
+      "price": 11.64,
       "previousClose": 16.38,
-      "dayHigh": 12.728,
-      "dayLow": 11.868,
+      "dayHigh": 12.136,
+      "dayLow": 11.42,
       "fiftyTwoWeekHigh": 51.76,
       "fiftyTwoWeekLow": 9.71,
       "history": [
@@ -3237,6 +3327,16 @@
           "date": "2026-12-28",
           "close": 12.130000114440918,
           "volume": 8447000
+        },
+        {
+          "date": "2026-12-29",
+          "close": 11.899999618530273,
+          "volume": 6940200
+        },
+        {
+          "date": "2026-12-30",
+          "close": 11.640000343322754,
+          "volume": 6793374
         }
       ]
     },
@@ -3245,10 +3345,10 @@
       "name": "Virgin Galactic Holdings, Inc.",
       "currency": "USD",
       "exchange": "NYQ",
-      "price": 1.08,
+      "price": 1.05,
       "previousClose": 3.04,
-      "dayHigh": 1.162,
-      "dayLow": 1.055,
+      "dayHigh": 1.09,
+      "dayLow": 1.02,
       "fiftyTwoWeekHigh": 8.9,
       "fiftyTwoWeekLow": 0.927,
       "history": [
@@ -3561,6 +3661,16 @@
           "date": "2026-12-28",
           "close": 1.1200000047683716,
           "volume": 5995800
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1.0800000429153442,
+          "volume": 8255800
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1.0499999523162842,
+          "volume": 7678330
         }
       ]
     },
@@ -3569,10 +3679,10 @@
       "name": "Globalstar, Inc.",
       "currency": "USD",
       "exchange": "NMS",
-      "price": 87.69,
+      "price": 87.48,
       "previousClose": 82.59,
-      "dayHigh": 87.77,
-      "dayLow": 87.47,
+      "dayHigh": 87.88,
+      "dayLow": 87.2,
       "fiftyTwoWeekHigh": 88,
       "fiftyTwoWeekLow": 53.67,
       "history": [
@@ -3885,6 +3995,16 @@
           "date": "2026-12-28",
           "close": 87.55000305175781,
           "volume": 412900
+        },
+        {
+          "date": "2026-12-29",
+          "close": 87.69000244140625,
+          "volume": 321700
+        },
+        {
+          "date": "2026-12-30",
+          "close": 87.4800033569336,
+          "volume": 362505
         }
       ]
     },
@@ -3898,7 +4018,7 @@
       "dayHigh": 49.44,
       "dayLow": 47.135,
       "fiftyTwoWeekHigh": 57.18,
-      "fiftyTwoWeekLow": 17.08,
+      "fiftyTwoWeekLow": 17.251,
       "history": [
         {
           "date": "2026-12-16",
@@ -3912,10 +4032,10 @@
       "name": "BlackSky Technology Inc.",
       "currency": "USD",
       "exchange": "NYQ",
-      "price": 17.14,
+      "price": 16.84,
       "previousClose": 21.89,
-      "dayHigh": 18.063,
-      "dayLow": 16.91,
+      "dayHigh": 17.47,
+      "dayLow": 16.48,
       "fiftyTwoWeekHigh": 52.88,
       "fiftyTwoWeekLow": 14.33,
       "history": [
@@ -4228,6 +4348,16 @@
           "date": "2026-12-28",
           "close": 16.979999542236328,
           "volume": 1092600
+        },
+        {
+          "date": "2026-12-29",
+          "close": 17.139999389648438,
+          "volume": 739200
+        },
+        {
+          "date": "2026-12-30",
+          "close": 16.84000015258789,
+          "volume": 656474
         }
       ]
     },
@@ -4236,10 +4366,10 @@
       "name": "Satellogic Inc.",
       "currency": "USD",
       "exchange": "NCM",
-      "price": 2.64,
+      "price": 2.59,
       "previousClose": 5.6,
-      "dayHigh": 2.84,
-      "dayLow": 2.59,
+      "dayHigh": 2.655,
+      "dayLow": 2.5,
       "fiftyTwoWeekHigh": 12,
       "fiftyTwoWeekLow": 1.82,
       "history": [
@@ -4552,6 +4682,16 @@
           "date": "2026-12-28",
           "close": 2.630000114440918,
           "volume": 3377700
+        },
+        {
+          "date": "2026-12-29",
+          "close": 2.640000104904175,
+          "volume": 3554300
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2.5899999141693115,
+          "volume": 3482463
         }
       ]
     },
@@ -4560,10 +4700,10 @@
       "name": "Momentus Inc.",
       "currency": "USD",
       "exchange": "NCM",
-      "price": 1.68,
+      "price": 1.61,
       "previousClose": 3.7,
-      "dayHigh": 1.87,
-      "dayLow": 1.65,
+      "dayHigh": 1.7,
+      "dayLow": 1.572,
       "fiftyTwoWeekHigh": 22.2,
       "fiftyTwoWeekLow": 1.35,
       "history": [
@@ -4876,6 +5016,16 @@
           "date": "2026-12-28",
           "close": 1.7300000190734863,
           "volume": 562400
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1.6799999475479126,
+          "volume": 550400
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1.6100000143051147,
+          "volume": 454500
         }
       ]
     },
@@ -4884,18 +5034,13 @@
       "name": "Airbus SE",
       "currency": "EUR",
       "exchange": "PAR",
-      "price": 208.95,
-      "previousClose": 190.48,
-      "dayHigh": 210.1,
-      "dayLow": 207.45,
+      "price": 209.55,
+      "previousClose": 190.62,
+      "dayHigh": 209.75,
+      "dayLow": 208.1,
       "fiftyTwoWeekHigh": 221.3,
       "fiftyTwoWeekLow": 157.42,
       "history": [
-        {
-          "date": "2026-09-29",
-          "close": 190.47999572753906,
-          "volume": 1083115
-        },
         {
           "date": "2026-09-30",
           "close": 190.6199951171875,
@@ -5210,6 +5355,16 @@
           "date": "2026-12-28",
           "close": 209.39999389648438,
           "volume": 519443
+        },
+        {
+          "date": "2026-12-29",
+          "close": 208.9499969482422,
+          "volume": 504447
+        },
+        {
+          "date": "2026-12-30",
+          "close": 209.5500030517578,
+          "volume": 436268
         }
       ]
     },
@@ -5218,18 +5373,13 @@
       "name": "Thales S.A.",
       "currency": "EUR",
       "exchange": "PAR",
-      "price": 286.9,
-      "previousClose": 226.6,
-      "dayHigh": 288.5,
-      "dayLow": 284.5,
+      "price": 288.1,
+      "previousClose": 224.5,
+      "dayHigh": 288.2,
+      "dayLow": 285.4,
       "fiftyTwoWeekHigh": 288.5,
       "fiftyTwoWeekLow": 211.9,
       "history": [
-        {
-          "date": "2026-09-29",
-          "close": 226.60000610351562,
-          "volume": 184687
-        },
         {
           "date": "2026-09-30",
           "close": 224.5,
@@ -5544,6 +5694,16 @@
           "date": "2026-12-28",
           "close": 286.20001220703125,
           "volume": 148401
+        },
+        {
+          "date": "2026-12-29",
+          "close": 286.8999938964844,
+          "volume": 155555
+        },
+        {
+          "date": "2026-12-30",
+          "close": 288.1000061035156,
+          "volume": 107426
         }
       ]
     },
@@ -5552,18 +5712,13 @@
       "name": "Dassault Aviation société anonyme",
       "currency": "EUR",
       "exchange": "PAR",
-      "price": 372.4,
-      "previousClose": 287.2,
-      "dayHigh": 374.6,
-      "dayLow": 369.4,
+      "price": 372.8,
+      "previousClose": 284,
+      "dayHigh": 373.4,
+      "dayLow": 369.6,
       "fiftyTwoWeekHigh": 374.6,
       "fiftyTwoWeekLow": 270,
       "history": [
-        {
-          "date": "2026-09-29",
-          "close": 287.20001220703125,
-          "volume": 45831
-        },
         {
           "date": "2026-09-30",
           "close": 284,
@@ -5878,6 +6033,16 @@
           "date": "2026-12-28",
           "close": 371.3999938964844,
           "volume": 21716
+        },
+        {
+          "date": "2026-12-29",
+          "close": 372.3999938964844,
+          "volume": 29258
+        },
+        {
+          "date": "2026-12-30",
+          "close": 372.79998779296875,
+          "volume": 27285
         }
       ]
     },
@@ -5886,18 +6051,13 @@
       "name": "Safran SA",
       "currency": "EUR",
       "exchange": "PAR",
-      "price": 331.2,
-      "previousClose": 335.1,
-      "dayHigh": 331.2,
-      "dayLow": 328.5,
+      "price": 330.7,
+      "previousClose": 334.4,
+      "dayHigh": 330.8,
+      "dayLow": 328.7,
       "fiftyTwoWeekHigh": 366.5,
       "fiftyTwoWeekLow": 262.6,
       "history": [
-        {
-          "date": "2026-09-29",
-          "close": 335.1000061035156,
-          "volume": 539466
-        },
         {
           "date": "2026-09-30",
           "close": 334.3999938964844,
@@ -6212,6 +6372,16 @@
           "date": "2026-12-28",
           "close": 330.79998779296875,
           "volume": 233024
+        },
+        {
+          "date": "2026-12-29",
+          "close": 331.20001220703125,
+          "volume": 319953
+        },
+        {
+          "date": "2026-12-30",
+          "close": 330.70001220703125,
+          "volume": 233692
         }
       ]
     },
@@ -6220,18 +6390,13 @@
       "name": "Eutelsat Communications S.A.",
       "currency": "EUR",
       "exchange": "PAR",
-      "price": 1.8,
-      "previousClose": 1.6,
-      "dayHigh": 1.8265,
-      "dayLow": 1.7665,
+      "price": 1.765,
+      "previousClose": 1.582,
+      "dayHigh": 1.824,
+      "dayLow": 1.765,
       "fiftyTwoWeekHigh": 4.556,
-      "fiftyTwoWeekLow": 1.3535,
+      "fiftyTwoWeekLow": 1.354,
       "history": [
-        {
-          "date": "2026-09-29",
-          "close": 1.600000023841858,
-          "volume": 2170739
-        },
         {
           "date": "2026-09-30",
           "close": 1.5820000171661377,
@@ -6546,6 +6711,16 @@
           "date": "2026-12-28",
           "close": 1.7695000171661377,
           "volume": 696394
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1.7999999523162842,
+          "volume": 1172723
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1.7654999494552612,
+          "volume": 828008
         }
       ]
     },
@@ -6554,18 +6729,13 @@
       "name": "WisdomTree Space Economy UCITS ETF USD Acc",
       "currency": "EUR",
       "exchange": "GER",
-      "price": 14.948,
-      "previousClose": 15.33,
-      "dayHigh": 15.048,
-      "dayLow": 14.74,
+      "price": 14.956,
+      "previousClose": 15.332,
+      "dayHigh": 14.966,
+      "dayLow": 14.888,
       "fiftyTwoWeekHigh": 23.383,
       "fiftyTwoWeekLow": 11.68,
       "history": [
-        {
-          "date": "2026-09-29",
-          "close": 15.329999923706055,
-          "volume": 1260
-        },
         {
           "date": "2026-09-30",
           "close": 15.331999778747559,
@@ -6870,11 +7040,21 @@
           "date": "2026-12-28",
           "close": 14.62600040435791,
           "volume": 2328
+        },
+        {
+          "date": "2026-12-29",
+          "close": 14.947999954223633,
+          "volume": 1130
+        },
+        {
+          "date": "2026-12-30",
+          "close": 14.956000328063965,
+          "volume": 931
         }
       ]
     }
   },
-  "timestamp": "2026-12-30T01:46:29.919Z",
+  "timestamp": "2026-12-30T21:20:29.609Z",
   "source": "Yahoo Finance",
   "count": 22,
   "regions": {
